@@ -1,0 +1,4 @@
+Model: HGB
+AUC Logit=0.9041, HGB=0.9099
+Threshold=0.909656, TPR=0.741, FPR=0.068, Precision=0.985
+Status=OK | Target: TPR≥0.50, FPR<0.07
